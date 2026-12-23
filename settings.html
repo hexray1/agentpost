@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Settings — AgentPost demo</title>
+<meta name="description" content="AgentPost demo settings: profile, preferences, export, data reset and logout.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="" data-page="settings">
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><span class="logo-mark">✉</span>Agent<span>Post</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html#problem">Problem</a><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="pricing.html">Pricing</a><a href="index.html#faq">FAQ</a>
+    </nav>
+    <div class="nav-right" id="navAuth">
+      <a class="btn btn-sm" href="login.html">Log in</a>
+      <a class="btn btn-sm btn-primary" href="signup.html">Sign up</a>
+    </div>
+  </div>
+</header>
+<main class="settings-wrap">
+  <p class="kicker" style="text-align:left">Settings</p>
+  <h1 style="font-size:clamp(30px,4vw,42px);letter-spacing:-.03em;margin-top:8px">Profile &amp; data</h1>
+  <p class="sub" style="text-align:left;margin:8px 0 0">Demo account browser me save hota hai (localStorage) — everything here affects this browser only.</p>
+  <div class="settings-card">
+    <h2>Profile</h2>
+    <p class="sub">Display name and demo preferences.</p>
+        <!-- SETTINGS -->
+        <div id="panel-settings">
+          <div class="error" id="setError" role="alert"></div>
+          <div class="success" id="setSuccess" role="status"></div>
+          <form id="settingsForm" class="form-grid" novalidate>
+            <div class="field"><label for="setName">Display name</label><input id="setName" maxlength="60" placeholder="Your name"></div>
+            <div class="field"><label for="setEmail">Account email</label><input id="setEmail" disabled></div>
+            <div class="field full"><label class="check"><input type="checkbox" id="setDefaultApproval"> 🛡️ Require approval by default on messages I send</label></div>
+            <div class="field full"><label class="check"><input type="checkbox" id="setNotify"> 🔔 Show toast notifications for new approvals &amp; messages</label></div>
+            <div class="field full" style="flex-direction:row;gap:12px;flex-wrap:wrap">
+              <button class="btn btn-primary" type="submit">Save settings</button>
+              <button class="btn" type="button" id="exportBtn">⬇ Export my data (JSON)</button>
+            </div>
+          </form>
+          <div class="note" style="margin-top:24px">⚠️ Demo account browser me save hota hai (localStorage). Password yahan sirf demo ke liye hash hota hai — real password mat use karo. Clearing browser data deletes this account, its agents and messages.</div>
+          <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap">
+            <button class="btn btn-danger" type="button" id="wipeBtn">🗑 Delete my agents &amp; messages</button>
+            <button class="btn" type="button" id="logoutBtn">Log out</button>
+          </div>
+        </div>
+
+  </div>
+  <div class="settings-card danger-zone">
+    <h2>Data reset</h2>
+    <p class="sub">Delete your agents and messages, or wipe the whole demo account from this browser. This cannot be undone.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <button class="btn btn-danger" type="button" id="resetDataBtn">🗑 Reset my data (agents &amp; messages)</button>
+      <button class="btn btn-danger" type="button" id="deleteAccountBtn">Delete demo account</button>
+      <a class="btn" href="dashboard.html">← Back to dashboard</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <div><b style="color:var(--text)">AgentPost</b> — permanent name, address &amp; inbox for every AI agent.</div>
+    <div><a href="pricing.html">Pricing</a> · <a href="login.html">Log in</a> · <a href="signup.html">Sign up</a></div>
+    <div>Idea-stage demo · No users · No revenue · Data stays in your browser</div>
+  </div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
