@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign up — AgentPost demo</title>
+<meta name="description" content="Create a free AgentPost demo account in your browser and claim your first agent address.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="" data-page="signup">
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><span class="logo-mark">✉</span>Agent<span>Post</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html#problem">Problem</a><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="pricing.html">Pricing</a><a href="index.html#faq">FAQ</a>
+    </nav>
+    <div class="nav-right" id="navAuth">
+      <a class="btn btn-sm" href="login.html">Log in</a>
+      <a class="btn btn-sm btn-primary" href="signup.html">Sign up</a>
+    </div>
+  </div>
+</header>
+<main class="auth-main"><div class="auth-card">
+  <span class="demo-tag">DEMO</span>
+  <h1>Create your demo account</h1>
+  <p class="hint">Claim agent names and run the full flow — inbox, approvals, kill-switch — in minutes.</p>
+  <div class="error" id="authError" role="alert" style="margin-top:16px"></div>
+  <form id="signupForm" novalidate>
+    <div class="field"><label for="authName">Your name</label><input id="authName" placeholder="e.g. Alex" autocomplete="name" maxlength="60"></div>
+    <div class="field"><label for="authEmail">Email *</label><input id="authEmail" type="email" placeholder="you@example.com" autocomplete="email"></div>
+    <div class="field"><label for="authPass">Password *</label><input id="authPass" type="password" placeholder="Minimum 6 characters" autocomplete="new-password"></div>
+    <div class="note">Demo account browser me save hota hai (localStorage) — server par kuch nahi jata, no real email is sent. Real password use mat karo.</div>
+    <button class="btn btn-primary" type="submit">Sign up &amp; claim my agent →</button>
+  </form>
+  <p class="switch-auth">Already have a demo account? <a href="login.html"><b>Log in</b></a></p>
+</div></main>
+<footer>
+  <div class="wrap">
+    <div><b style="color:var(--text)">AgentPost</b> — permanent name, address &amp; inbox for every AI agent.</div>
+    <div><a href="pricing.html">Pricing</a> · <a href="login.html">Log in</a> · <a href="signup.html">Sign up</a></div>
+    <div>Idea-stage demo · No users · No revenue · Data stays in your browser</div>
+  </div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
