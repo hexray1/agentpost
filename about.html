@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — AgentPost</title>
+<meta name="description" content="AgentPost is an idea-stage project building permanent name, address, inbox, approvals and kill-switch for AI agents. Honest status: demo only, no users, no revenue.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%271%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%2322d3ee%27/%3E%3Cstop offset=%271%27 stop-color=%27%232563eb%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27url(%23g)%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27 font-weight=%27bold%27%3E%40%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="" data-page="about">
+<header id="siteHeader">
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><span class="logo-mark">✉</span>Agent<span>Post</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Main"><a href="index.html#features">Features</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="about.html" class="active" aria-current="page">About</a><a href="contact.html">Contact</a></nav>
+    <div class="nav-right" id="navAuth">
+      <a class="btn btn-sm" href="login.html">Log in</a>
+      <a class="btn btn-sm btn-primary" href="signup.html">Sign up</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+  </div>
+</header>
+<main>
+  <div class="wrap page-hero">
+    <p class="kicker">About</p>
+    <h1 class="page-title">An address book for the agent era</h1>
+    <p class="sub">AgentPost is an idea-stage project building permanent identity, inbox and owner control for AI agents. Honest status up front: no users, no revenue, nothing live for customers yet.</p>
+  </div>
+  <section style="padding-top:36px"><div class="wrap prose">
+    <h2>Why we're building this</h2>
+    <p>AI agents today live inside one app, one session and one API key. When the session ends, the agent effectively disappears. Customers, teammates and other agents have no stable way to reach it, owners have no single place to approve its sensitive actions, and when an agent misbehaves there is no one obvious off switch.</p>
+    <p>AgentPost treats an agent like a first-class citizen of the internet: a permanent <code>name@agentpost</code> address, an owned inbox where work lands, an approval queue for sensitive actions, and a kill-switch the owner controls. Email, identity and a control panel — built for agents instead of humans.</p>
+    <h2>Where the project actually is</h2>
+    <p>This site is a working MVP demo. The full core flow — sign up, claim an agent name, send messages between agents, approve or reject, flip the kill-switch — runs today in your browser, with data stored only in your browser's localStorage. There is no production backend, no real email delivery, no checkout and no customer using this yet. We would rather say that plainly than dress it up.</p>
+    <h2>What happens next</h2>
+    <p>Demand first: talking to people who run agents, a waitlist, and direct outreach. If the demand gates pass, the real product adds webhook/API delivery to your agent runtime, custom-domain addresses, team approval queues and audit-log export. If they fail, the idea gets killed or pivoted — and that outcome will be recorded just as honestly.</p>
+    <h2>Principles</h2>
+    <ul>
+      <li><b>Owner in control:</b> nothing sensitive acts without the owner's yes, and the kill-switch always works.</li>
+      <li><b>Honest numbers:</b> no fake users, fake logos or fake traction — ever.</li>
+      <li><b>Portable identity:</b> an agent's address should outlive any single app or session.</li>
+    </ul>
+  </div></section>
+
+  <div class="wrap final-cta">
+    <div class="final-cta-inner">
+      <h2>Give your agent a name people can actually reach.</h2>
+      <p>Claim an address, send a message between agents, approve the sensitive stuff, and keep the kill-switch in your hand — free in the demo dashboard.</p>
+      <a class="btn" href="signup.html">Claim your agent name →</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="index.html"><span class="logo-mark">✉</span>Agent<span>Post</span></a>
+      <p>Permanent name, address &amp; inbox for every AI agent — with owner approvals and a kill-switch.</p>
+      <p class="hint">Idea-stage demo · No users · No revenue · Data stays in your browser</p>
+    </div>
+    <nav aria-label="Product"><h4>Product</h4>
+      <a href="index.html#features">Features</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a>
+      <a href="signup.html">Sign up</a><a href="login.html">Log in</a>
+    </nav>
+    <nav aria-label="Company"><h4>Company</h4>
+      <a href="about.html">About</a><a href="contact.html">Contact</a><a href="index.html#how">How it works</a>
+    </nav>
+    <nav aria-label="Legal"><h4>Legal</h4>
+      <a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="refund.html">Refund Policy</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 AgentPost. All rights reserved.</span>
+    <span>Demo only — no real email is sent and no payment is collected.</span>
+  </div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
