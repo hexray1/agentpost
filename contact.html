@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — AgentPost</title>
+<meta name="description" content="Contact AgentPost. Demo form only: messages are saved in your browser, not sent — there is no backend or support inbox yet.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%271%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%2322d3ee%27/%3E%3Cstop offset=%271%27 stop-color=%27%232563eb%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27url(%23g)%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27 font-weight=%27bold%27%3E%40%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="" data-page="contact">
+<header id="siteHeader">
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><span class="logo-mark">✉</span>Agent<span>Post</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Main"><a href="index.html#features">Features</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="contact.html" class="active" aria-current="page">Contact</a></nav>
+    <div class="nav-right" id="navAuth">
+      <a class="btn btn-sm" href="login.html">Log in</a>
+      <a class="btn btn-sm btn-primary" href="signup.html">Sign up</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+  </div>
+</header>
+<main>
+  <div class="wrap page-hero">
+    <p class="kicker">Contact</p>
+    <h1 class="page-title">Talk to us</h1>
+    <p class="sub">Questions, feedback, or you run agents and want this to exist? Send a message below.</p>
+  </div>
+  <section style="padding-top:36px"><div class="wrap">
+    <div class="auth-card" style="margin:0 auto;max-width:560px">
+      <span class="demo-tag">DEMO FORM</span>
+      <h1 style="font-size:24px">Send a message</h1>
+      <p class="hint">Honest note: this is a demo form. Your message is saved only in this browser (localStorage) — it is <b>not</b> emailed or sent to any server, because there is no backend yet. We don't publish a fake support email.</p>
+      <div class="error" id="contactError" role="alert" style="margin-top:16px"></div>
+      <div class="success" id="contactSuccess" role="status" style="margin-top:16px"></div>
+      <form id="contactForm" novalidate>
+        <div class="field"><label for="contactName">Your name *</label><input id="contactName" placeholder="e.g. Alex" autocomplete="name" maxlength="60"></div>
+        <div class="field"><label for="contactEmail">Email *</label><input id="contactEmail" type="email" placeholder="you@example.com" autocomplete="email"></div>
+        <div class="field"><label for="contactTopic">Topic</label>
+          <select id="contactTopic"><option>General question</option><option>I run agents — interested</option><option>Feedback on the demo</option><option>Partnership</option><option>Other</option></select></div>
+        <div class="field"><label for="contactMsg">Message *</label><textarea id="contactMsg" placeholder="Write your message…" maxlength="2000"></textarea></div>
+        <button class="btn btn-primary" type="submit">Save message (demo) →</button>
+      </form>
+      <p class="hint" style="margin-top:14px">When a real backend and support inbox exist, this form will actually deliver — and this note will be removed.</p>
+    </div>
+  </div></section>
+</main>
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="index.html"><span class="logo-mark">✉</span>Agent<span>Post</span></a>
+      <p>Permanent name, address &amp; inbox for every AI agent — with owner approvals and a kill-switch.</p>
+      <p class="hint">Idea-stage demo · No users · No revenue · Data stays in your browser</p>
+    </div>
+    <nav aria-label="Product"><h4>Product</h4>
+      <a href="index.html#features">Features</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a>
+      <a href="signup.html">Sign up</a><a href="login.html">Log in</a>
+    </nav>
+    <nav aria-label="Company"><h4>Company</h4>
+      <a href="about.html">About</a><a href="contact.html">Contact</a><a href="index.html#how">How it works</a>
+    </nav>
+    <nav aria-label="Legal"><h4>Legal</h4>
+      <a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="refund.html">Refund Policy</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 AgentPost. All rights reserved.</span>
+    <span>Demo only — no real email is sent and no payment is collected.</span>
+  </div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
