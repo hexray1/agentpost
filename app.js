@@ -372,3 +372,37 @@ if(page==="signup")initSignup();
 else if(page==="login")initLogin();
 else if(page==="dashboard")initDashboard();
 else if(page==="settings")initSettings();
+
+/* ---------- mobile menu + contact form ---------- */
+(function(){
+  var btn=$("menuBtn"),header=$("siteHeader");
+  if(btn&&header){
+    btn.addEventListener("click",function(){
+      var open=header.classList.toggle("nav-open");
+      btn.setAttribute("aria-expanded",open?"true":"false");
+      btn.setAttribute("aria-label",open?"Close menu":"Open menu");
+      btn.textContent=open?"✕":"☰";
+    });
+    header.querySelectorAll(".nav-links a").forEach(function(a){
+      a.addEventListener("click",function(){
+        header.classList.remove("nav-open");
+        btn.setAttribute("aria-expanded","false");btn.textContent="☰";
+      });
+    });
+  }
+  if(document.body.dataset.page==="contact"){
+    $("contactForm").addEventListener("submit",function(e){
+      e.preventDefault();hideBox("contactError");hideBox("contactSuccess");
+      var name=$("contactName").value.trim(),email=$("contactEmail").value.trim().toLowerCase(),msg=$("contactMsg").value.trim();
+      if(!name)return showErr("contactError","Please enter your name.");
+      if(!validEmail(email))return showErr("contactError","Please enter a valid email address.");
+      if(msg.length<5)return showErr("contactError","Please write a message (at least 5 characters).");
+      var saved=load("ap_contact_messages",[]);
+      saved.unshift({id:uid(),name:name,email:email,topic:$("contactTopic").value,message:msg,createdAt:Date.now()});
+      save("ap_contact_messages",saved.slice(0,50));
+      $("contactForm").reset();
+      showOk("contactSuccess","✅ Saved in this browser (demo). Honest reminder: nothing was emailed or sent to a server — there is no backend yet.");
+      toast("💾 Demo message saved locally — not sent.");
+    });
+  }
+})();
